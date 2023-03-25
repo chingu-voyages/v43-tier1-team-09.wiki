@@ -1,6 +1,4 @@
-====================================================================================
-	Instructions for getting your project into a proper development state
-====================================================================================
+# Instructions for getting your project into a proper development state
 
 1) Switch to development branch:
 ```git checkout development```
