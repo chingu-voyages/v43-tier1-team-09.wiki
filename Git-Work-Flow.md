@@ -15,11 +15,11 @@
 5) Switch to your newly created branch:
 ```git checkout <style>-<issue-number>/<issue>/<GitHub Username>```
 
-6) Create a css file
+6) Create or make changes
 
-7) Import css file to story.html file
+7) `git add .`, `git commit -m 'atomic message'`
 
-8) Style page to be mobile friendly with css
+8) repeat until finished with issue
 
 9) When you are happy with changes made stage them to the repository:
 ```git add <filename>.<extension>```
