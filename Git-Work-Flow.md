@@ -25,7 +25,7 @@
 ```git add <filename>.<extension>```
 
 10) Provide an atomic commit message (simply state what is being done in present tense):
-```git commit -m 'styles story page'```
+```git commit -m 'does this thing'```
 
 11) Push your local changes to our repository:
 ```git push --set-upstream origin <style>-<issue-number>/<issue>/<GitHub Username>```
